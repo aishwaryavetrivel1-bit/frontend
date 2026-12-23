@@ -1,0 +1,26 @@
+.img {
+    width: 50%;
+    
+}
+.content{
+    position: relative;
+    bottom: 170px;
+    color: black;
+    left: 300px;
+    font-size: 20px;
+
+
+    
+}
+.btn{
+    height: 50px;
+    background-color: bisque;
+    border-radius: 999px;
+    font-family: sans-serif;
+}
+.secimg{
+    position: relative;
+    bottom: 200px;
+    width: 400px;
+    height: 100px;
+}

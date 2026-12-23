@@ -1,0 +1,57 @@
+.parent{
+    background-color: bisque;
+    border: 2px solid ghostwhite;
+    margin-top: 50px;
+    height: 650px;
+    width: 400px;
+}
+.sec {
+    background-color: burlywood;
+    height: 250px;
+    width: 250px;
+    position: relative;
+    bottom: 690px;
+    margin-left: 75px;
+    
+}
+.text{
+    position: relative;
+    font-style: italic;
+    bottom: 850px;
+    margin-left: 90px;
+    color: white;
+}
+.b1{
+    position: relative;
+    height: 15px;
+    width: 15px;
+    background-color: burlywood;
+    bottom: 700px;
+    margin-left: 100px;
+}
+.b2{
+    position: relative;
+    height: 15px;
+    width: 15px;
+    background-color: sandybrown;
+    bottom: 710px;
+    margin-left: 120px;
+}
+.b3{
+    position: relative;
+    height: 15px;
+    width: 15px;
+    background-color: saddlebrown;
+    bottom: 720px;
+    margin-left: 140px;
+}
+.b4{
+    position: relative;
+    height: 15px;
+    width: 15px;
+    background-color: brown;
+    bottom: 740px;
+    margin-left: 160px;
+}
+
+
